@@ -123,6 +123,6 @@ Para montagem devem ser seguidos os seguintes passos:
 1. Monte o dispositivo do LED piscante [da primeira seção](#o-led-piscante).
 2. Adicione um segundo LED branco cálido (amarelado) próximo ao LCD. O terminal negativo do LED deve ser ligado à trilha azul energizada do protoboard e o terminal positivo ao pino D3 do Arduino via um resistência de 330 Ω.
 3. Adicione o fotossensor:
-> a. No caso do BPW34, conecte o terminal negativo do BPW34 à trilha azul energizada da protoboard e o outro terminal deve ser conectado tanto ao pino A1 do Arduino como  também à trilha vermelha do protoboard, via um resistor de 1 kΩ.
+a. No caso do BPW34, conecte o terminal negativo do BPW34 à trilha azul energizada da protoboard e o outro terminal deve ser conectado tanto ao pino A1 do Arduino como  também à trilha vermelha do protoboard, via um resistor de 1 kΩ.
 
 
