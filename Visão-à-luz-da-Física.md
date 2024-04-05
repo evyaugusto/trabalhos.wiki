@@ -369,7 +369,7 @@ void CalculaFeq(){
 
 #### Para o caso do foto diodo BPW34
 
-![image](https://github.com/evyaugusto/trabalhos/assets/91223573/76bddfb9-4bd6-46ef-915a-25e5ee9ea7b8)
+![freqLed03_Esquemático](https://github.com/evyaugusto/trabalhos/assets/91223573/932f9b5b-517d-4d71-819c-f40a03299a43)
 
 
 ```
@@ -610,8 +610,11 @@ void CalculaFeq(){
 ```
 
 ## O sensor de cores
+![image](https://github.com/evyaugusto/trabalhos/assets/91223573/996a51d6-caeb-4054-b769-4b994d69d04a)
 
 ### Programação do Arduino
+
+![detetorCor_Esquemático](https://github.com/evyaugusto/trabalhos/assets/91223573/612e00c9-51b4-4d35-bc16-70d5889633cb)
 
 ```
 #include <Wire.h>
