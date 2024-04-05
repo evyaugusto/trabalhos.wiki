@@ -14,6 +14,9 @@ Para montagem devem ser seguidos os seguintes passos:
 
 ### Programação do Arduino
 
+![image](https://github.com/evyaugusto/trabalhos/assets/91223573/5dc5b527-ba11-4f71-af5f-4a36f716b5ac)
+
+
 ```
 #include#include
 #include<Wire.h>
@@ -128,6 +131,9 @@ Para montagem devem ser seguidos os seguintes passos:
 
 ### Programação do Arduino
 #### Para o caso da foto resistência ou LDR
+
+![image](https://github.com/evyaugusto/trabalhos/assets/91223573/174234b2-8513-4dff-a60b-6ae7a25f4380)
+
 ```
 #include <Wire.h>
 #include <Adafruit_GFX.h>
@@ -362,6 +368,10 @@ void CalculaFeq(){
 ```
 
 #### Para o caso do foto diodo BPW34
+
+![image](https://github.com/evyaugusto/trabalhos/assets/91223573/76bddfb9-4bd6-46ef-915a-25e5ee9ea7b8)
+
+
 ```
 #include <Wire.h>
 #include <Adafruit_GFX.h>
