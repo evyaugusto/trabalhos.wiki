@@ -612,6 +612,15 @@ void CalculaFeq(){
 ## O sensor de cores
 ![image](https://github.com/evyaugusto/trabalhos/assets/91223573/996a51d6-caeb-4054-b769-4b994d69d04a)
 
+
+Para montagem devem ser seguidos os seguintes passos:
+1. Coloque o Arduino NANO no centro, próximo a um dos extremos da protoboard MB102.
+2. No outro extremo do MB102 coloque a fonte de energia respeitando a polaridade: positivo no trilho vermelho e negativo na trilha azul.
+3. Entre o Arduino e a fonte de tensão, coloque o LED RGB de 4 pinos. 
+4. Ligue o terminal (perna) mais comprido do LED RGB ao trilho azul, caso o RGB seja do tipo cátodo comum, ou ao trilho vermelho, caso seja do tipo ânodo comum.
+5. Identifique cada terminal do RGB segundo a seguinte ordem: terminal do LED vermelho, terminal do cátodo ou anodo (, terminal do LED verde e terminal do LED azul.
+6. Lige o terminal do LED vermelho ao pino D5 do Arduino via uma resistência de 
+
 ### Programação do Arduino
 
 ![detetorCor_Esquemático](https://github.com/evyaugusto/trabalhos/assets/91223573/612e00c9-51b4-4d35-bc16-70d5889633cb)
